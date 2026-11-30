@@ -1,0 +1,210 @@
+<title>Detailing Site Template</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a local business landing page that sells bookings
+   IDEA a fresh detail: the same car half grimy, half gleaming, the line between them under the visitor's thumb
+   PICTURE large side-view candy red car with a draggable before/after wipe
+   COLOUR clean white, deep wet-asphalt ink, candy red paint, soap aqua accent
+   TYPE Archivo 900 display + Archivo text
+   LAYOUT laptop: title and call buttons across the top, car full width beneath; phone: title, car, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1418);--ink:light-dark(#0f1a20,#eef4f6);--soft:light-dark(#5a6b73,#9fb0b8);--panel:light-dark(#f1f6f7,#172128);--line:light-dark(#dbe5e8,#26343c);--red:#d7192c;--aqua:light-dark(#0aa6b8,#3fd3e2);--road:light-dark(#0f1a20,#05090b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:14px}
+.logo{font-weight:900;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.logo b{color:var(--red)}
+.links{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.links a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--ink);white-space:nowrap;cursor:pointer;font-size:16px;background:none;color:var(--ink)}
+.btn.hot{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.hero{padding-top:8px}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+h1{font-size:clamp(38px,5.6vw,72px);line-height:1.02;letter-spacing:-.03em;margin:0;font-weight:900}
+.lede{font-size:18px;color:var(--soft);margin:0 0 16px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.phone{font-weight:800;font-size:15px;margin-top:10px;color:var(--soft)}
+.stage{position:relative;margin-top:28px;border-radius:22px;overflow:hidden;background:linear-gradient(#cfeff4,#f4fbfc 70%);aspect-ratio:2.6/1;min-height:220px}
+:root[data-theme=dark] .stage{background:linear-gradient(#0d2a33,#13252c 70%)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stage{background:linear-gradient(#0d2a33,#13252c 70%)}}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{position:absolute;top:14px;font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;background:var(--bg);color:var(--ink)}
+.tag.l{left:14px}.tag.r{right:14px;background:var(--aqua);color:#04222a}
+#wipe{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.hint{font-size:14px;color:var(--soft);margin-top:10px}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;font-weight:900}
+.sub{color:var(--soft);margin:0 0 28px;max-width:60ch}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tier{background:var(--panel);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;border:2px solid transparent}
+.tier.pick{border-color:var(--red)}
+.tier h3{margin:0;font-size:22px}
+.price{font-size:44px;font-weight:900;letter-spacing:-.02em;line-height:1}
+.price small{font-size:15px;font-weight:600;color:var(--soft)}
+.tier ul{margin:0;padding-left:18px;flex:1}
+.flag{font-size:13px;font-weight:800;color:var(--red)}
+.addons{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px}
+.addon{display:flex;justify-content:space-between;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:12px}
+.addon b{white-space:nowrap}
+.dark{background:var(--road);color:#eef4f6}
+.dark .sub{color:#9fb0b8}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.step .n{font-size:56px;font-weight:900;color:var(--aqua);line-height:1}
+.step h3{margin:8px 0 4px;font-size:20px}
+.step p{margin:0;color:#b9c7cd}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.areas{display:flex;flex-wrap:wrap;gap:8px}
+.areas span{padding:8px 14px;border-radius:999px;background:var(--panel);font-weight:600;font-size:15px}
+.rev{background:var(--panel);border-radius:16px;padding:20px;margin-bottom:12px}
+.rev .stars{color:var(--red);font-size:18px;letter-spacing:2px}
+.rev p{margin:6px 0}
+.rev .who{font-size:14px;color:var(--soft)}
+.note{font-size:13px;color:var(--soft)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--panel);padding:24px;border-radius:18px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px Archivo,system-ui,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.ok{grid-column:1/-1;background:var(--aqua);color:#04222a;padding:14px;border-radius:10px;font-weight:700}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:800;cursor:pointer;font-size:17px}
+details p{margin:8px 0 0;color:var(--soft)}
+footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:15px}
+footer .note{color:#9fb0b8}
+@media(max-width:860px){.top,.two{grid-template-columns:minmax(0,1fr)}.tiers{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.links{display:none}.stage{aspect-ratio:1.6/1}form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
+
+<div class="band hero">
+ <div class="wrap">
+  <nav>
+   <a class="logo" href="#top">Northland <b>Shine</b></a>
+   <div class="links"><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#areas">Service area</a><a href="#book">Book</a></div>
+   <a class="btn hot" href="#book">Book now</a>
+  </nav>
+  <div class="top" id="top">
+   <h1>Mobile car detailing. We come to you, anywhere in KC.</h1>
+   <div>
+    <p class="lede">Hand wash, deep interior clean and ceramic coating in your driveway or office lot. Book online in 60 seconds.</p>
+    <div class="ctas"><a class="btn hot" href="#book">Get a quote</a><a class="btn" href="tel:8165550142">Call (816) 555-0142</a></div>
+    <div class="phone">Mon–Sat, 7am–7pm · Fully insured</div>
+   </div>
+  </div>
+  <div class="stage" id="stage">
+   <svg id="car" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMax slice" aria-label="Car before and after detailing"></svg>
+   <span class="tag l">Before</span><span class="tag r">After</span>
+   <input id="wipe" type="range" min="0" max="100" value="52" aria-label="Drag to compare before and after">
+  </div>
+  <div class="hint">Drag across the car to compare.</div>
+ </div>
+</div>
+
+<div class="band" id="packages">
+ <div class="wrap">
+  <h2>Pick a package</h2>
+  <p class="sub">Prices for sedans and coupes. SUVs and trucks add $25–$50. Every package includes water and power. We bring everything.</p>
+  <div class="tiers" id="tiers"></div>
+  <div class="addons" id="addons"></div>
+ </div>
+</div>
+
+<div class="band dark" id="how">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">No drop-off, no waiting room.</p>
+  <div class="steps">
+   <div class="step"><div class="n">1</div><h3>Book online</h3><p>Choose a package and time. A $25 deposit holds your spot.</p></div>
+   <div class="step"><div class="n">2</div><h3>We show up</h3><p>Our van arrives with water, power and supplies. You don't need to be home.</p></div>
+   <div class="step"><div class="n">3</div><h3>Drive clean</h3><p>Pay the balance by card when it's done. Not happy? We fix it free within 48 hours.</p></div>
+  </div>
+ </div>
+</div>
+
+<div class="band" id="areas">
+ <div class="wrap two">
+  <div>
+   <h2>Serving the whole metro</h2>
+   <p class="sub">No travel fee inside these areas.</p>
+   <div class="areas" id="area"></div>
+  </div>
+  <div>
+   <h2>What customers say</h2>
+   <div class="rev"><div class="stars">★★★★★</div><p>Showed up on time, and my SUV looks better than when I bought it.</p><div class="who">Customer name · Lee's Summit</div></div>
+   <div class="rev"><div class="stars">★★★★★</div><p>They cleaned my car in my work parking lot. Super easy.</p><div class="who">Customer name · Overland Park</div></div>
+   <p class="note">Sample text. Replace with the client's real Google reviews.</p>
+  </div>
+ </div>
+</div>
+
+<div class="band" id="book" style="background:var(--panel)">
+ <div class="wrap two">
+  <div>
+   <h2>Book your detail</h2>
+   <p class="sub">Send a request and we'll text you within 1 hour to confirm a time.</p>
+   <details open><summary>How long does it take?</summary><p>Express takes about 1 hour. Full Detail takes 3–4 hours. Ceramic coating takes most of a day.</p></details>
+   <details><summary>Do I need to be home?</summary><p>No. Leave the keys somewhere safe and we'll text you photos when it's done.</p></details>
+   <details><summary>What if it rains?</summary><p>We reschedule for free, or work under your garage or carport.</p></details>
+  </div>
+  <form id="f" style="background:var(--bg)">
+   <label>Name<input id="nm" required autocomplete="name"></label>
+   <label>Phone<input id="ph" required type="tel" autocomplete="tel"></label>
+   <label>Package<select id="pk"></select></label>
+   <label>Vehicle<select id="vh"><option>Sedan / coupe</option><option>SUV / crossover</option><option>Truck / van</option></select></label>
+   <label>Preferred date<input id="dt" type="date"></label>
+   <label>ZIP code<input id="zp" inputmode="numeric" maxlength="5"></label>
+   <label class="full">Anything we should know?<textarea id="ms" rows="3"></textarea></label>
+   <button class="btn hot" type="submit">Request booking</button>
+   <div class="ok" id="ok" hidden></div>
+  </form>
+ </div>
+</div>
+
+<div class="band dark">
+ <footer class="wrap">
+  <div><div class="logo">Northland <b>Shine</b></div><div class="note">Mobile detailing in Kansas City, MO and KS</div></div>
+  <div>(816) 555-0142<br>hello@northlandshine.example</div>
+  <div class="note">Template demo with a sample business name and details.</div>
+ </footer>
+</div>
+
+<script>
+{
+const tiers=[
+ {n:'Express',p:79,t:'About 1 hr',f:['Hand wash and dry','Wheels and tires','Windows inside and out','Quick vacuum']},
+ {n:'Full Detail',p:189,t:'3–4 hrs',pick:1,f:['Everything in Express','Clay bar and wax','Seats shampooed','Carpets and mats extracted','Dash and vents cleaned']},
+ {n:'Ceramic',p:649,t:'Full day',f:['Full Detail inside and out','1-step paint correction','2-year ceramic coating','Water-beading glass treatment']}
+];
+const addons=[['Pet hair removal','$40'],['Odor removal','$60'],['Headlight restore','$70'],['Engine bay clean','$45'],['Monthly plan','from $99/mo']];
+const areas=['Kansas City, MO','Northland','Liberty','Gladstone','Independence','Lee\'s Summit','Raytown','Overland Park','Olathe','Lenexa','Shawnee','Kansas City, KS'];
+document.getElementById('tiers').innerHTML=tiers.map(x=>`<div class="tier${x.pick?' pick':''}">${x.pick?'<div class="flag">Most booked</div>':''}<h3>${x.n}</h3><div class="price">$${x.p} <small>${x.t}</small></div><ul>${x.f.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn${x.pick?' hot':''}" href="#book" data-p="${x.n}">Book ${x.n}</a></div>`).join('');
+document.getElementById('addons').innerHTML=addons.map(a=>`<div class="addon"><span>${a[0]}</span><b>${a[1]}</b></div>`).join('');
+document.getElementById('area').innerHTML=areas.map(a=>`<span>${a}</span>`).join('');
+const pk=document.getElementById('pk');
+pk.innerHTML=tiers.map(x=>`<option>${x.n} ($${x.p})</option>`).join('');
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{pk.selectedIndex=tiers.findIndex(t=>t.n===b.dataset.p)}));
+
+const body=(c,shade)=>`<path d="M120 270 C125 215 170 200 230 195 L330 140 C370 118 420 110 500 110 C590 110 640 125 690 165 L770 200 C840 208 880 225 885 270 L885 285 L120 285Z" fill="${c}"/>
+<path d="M350 150 C385 130 425 125 490 125 L495 195 L300 198Z M515 125 C580 126 620 135 660 168 L690 195 L520 195Z" fill="${shade}"/>
+<rect x="140" y="232" width="740" height="10" fill="#000" opacity=".12"/>`;
+const wheels=`<g fill="#151b1f"><circle cx="270" cy="285" r="58"/><circle cx="735" cy="285" r="58"/></g><g fill="#c4ccd0"><circle cx="270" cy="285" r="30"/><circle cx="735" cy="285" r="30"/></g>`;
+let dirt='';let s=7;for(let i=0;i<70;i++){s=s*16807%2147483647;const x=130+s%740;s=s*16807%2147483647;const y=150+s%135;s=s*16807%2147483647;dirt+=`<ellipse cx="${x}" cy="${y}" rx="${8+s%26}" ry="${4+s%10}" fill="#6b5a40" opacity=".55"/>`}
+let shine='';for(let i=0;i<4;i++)shine+=`<path d="M${520+i*70} 205 l14 -14 l14 14 l-14 14z" fill="#fff" opacity=".9"/>`;
+const svg=document.getElementById('car');
+svg.innerHTML=`<defs><clipPath id="cl"><rect id="cr" x="0" y="0" width="520" height="380"/></clipPath>
+<linearGradient id="pt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b4c"/><stop offset="1" stop-color="#a10e1c"/></linearGradient></defs>
+<rect x="0" y="330" width="1000" height="60" fill="#0f1a20" opacity=".9"/><ellipse cx="500" cy="340" rx="420" ry="14" fill="#000" opacity=".3"/>
+<g>${body('url(#pt)','#bfe7f0')}<path d="M210 205 C400 170 650 172 840 215" stroke="#fff" stroke-width="6" fill="none" opacity=".55"/>${shine}${wheels}</g>
+<g clip-path="url(#cl)">${body('#8a3a3a','#8c9a90')}${dirt}${wheels}<g fill="#6b5a40" opacity=".7"><circle cx="270" cy="285" r="30"/><circle cx="735" cy="285" r="30"/></g></g>
+<line id="ln" x1="520" y1="0" x2="520" y2="380" stroke="#fff" stroke-width="4"/><circle id="kn" cx="520" cy="190" r="20" fill="#fff"/><path id="ar" d="M508 190 l8 -8 v16z M532 190 l-8 -8 v16z" fill="#0f1a20"/>`;
+const w=document.getElementById('wipe'),cr=document.getElementById('cr'),ln=document.getElementById('ln'),kn=document.getElementById('kn'),ar=document.getElementById('ar');
+const set=()=>{const r=svg.getBoundingClientRect();const sc=Math.max(r.width/1000,r.height/380);const off=(r.width-1000*sc)/2;const x=(r.width*w.value/100-off)/sc;cr.setAttribute('width',x);ln.setAttribute('x1',x);ln.setAttribute('x2',x);kn.setAttribute('cx',x);ar.setAttribute('transform',`translate(${x-520} 0)`)};
+w.addEventListener('input',set);const ro=new ResizeObserver(set);ro.observe(svg);set();
+
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const ok=document.getElementById('ok');ok.textContent=`Thanks ${document.getElementById('nm').value.trim()||''}! This is a demo form. In the live site, the request goes to the owner's phone and email.`;ok.hidden=false});
+}
+</script>
