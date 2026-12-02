@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "kansas-city-backflow",
+    "name": "Kansas City Backflow",
+    "phone": "(816) 880-0578",
+    "city": "Kansas City",
+    "region": "MO",
+    "kind": "backflow",
+    "accent": "#1f6feb",
+    "eyebrow": "Backflow testing · Repair · Certification — Kansas City",
+    "headline": "Got a backflow test notice? We'll test it and file it.",
+    "lede": "Yearly backflow testing for homes, businesses and property managers across Kansas City. We test the device, send the report to your water utility, and remind you next year.",
+    "services": [
+      ["Annual backflow testing", "Testing for RPZ, double-check and PVB devices, with results filed with your water utility."],
+      ["Repair &amp; rebuilds", "Failed test? We repair or rebuild the assembly and retest it the same visit when parts allow."],
+      ["New installs", "Backflow assemblies for new irrigation systems, fire lines and commercial buildings."],
+      ["Property managers", "One schedule for all your buildings, with every report in one place."]
+    ],
+    "utilities": ["KC Water", "WaterOne", "Independence Water", "Lee's Summit Water", "Liberty", "Gladstone"],
+    "form": "test",
+    "source": "Name and phone from Yelp listing (unclaimed, 1 review). No website found. All service details are placeholders to confirm with the owner."
+  },
+  {
+    "slug": "reeves-backflow",
+    "name": "Reeves Backflow & Irrigation",
+    "phone": "(000) 000-0000",
+    "city": "Kansas City",
+    "region": "KS",
+    "kind": "backflow",
+    "accent": "#0f8a5f",
+    "eyebrow": "Backflow testing · Sprinkler &amp; irrigation — Kansas City, KS",
+    "headline": "Backflow tests and sprinkler service, from one crew.",
+    "lede": "Annual backflow testing and irrigation service for homes and businesses on the Kansas side. Your test, your sprinkler start-up and your winterization, booked in one place.",
+    "services": [
+      ["Annual backflow testing", "Certified testing with the report filed with your water utility."],
+      ["Sprinkler start-up", "Spring turn-on, head adjustments and a full system check."],
+      ["Winterization", "Blow-outs before the first hard freeze to protect pipes and your backflow device."],
+      ["Irrigation repair", "Broken heads, leaks, valves and controller problems."]
+    ],
+    "utilities": ["BPU (Kansas City, KS)", "WaterOne", "Olathe", "Overland Park", "Shawnee", "Lenexa"],
+    "form": "test",
+    "rating": "5.0★ on Yelp",
+    "source": "Name, 5.0 rating (2 reviews) from Yelp Kansas City, KS backflow list. Phone not found: replace (000) 000-0000 with the number on Google Maps before showing."
+  },
+  {
+    "slug": "brooks-grease",
+    "name": "Brooks Grease Service",
+    "phone": "(816) 750-1106",
+    "city": "Kansas City",
+    "region": "KS",
+    "street": "3901 Fairbanks Ave",
+    "kind": "grease",
+    "accent": "#c2410c",
+    "eyebrow": "Grease trap pumping · Used cooking oil — Kansas City",
+    "headline": "Grease trap pumping on a schedule, so the inspector never surprises you.",
+    "lede": "Grease trap and interceptor pumping plus used cooking oil collection for Kansas City restaurants, schools and commercial kitchens. Set your schedule once; we show up and keep the records.",
+    "services": [
+      ["Grease trap pumping", "Indoor traps and outdoor interceptors, on the schedule your city requires."],
+      ["Used cooking oil pickup", "Containers supplied and emptied on a regular route."],
+      ["Service records", "A pump log after every visit, ready for your health or sewer inspector."],
+      ["Emergency pump-outs", "Backup or overflow? Call and we'll get a truck out."]
+    ],
+    "utilities": ["Kansas City, MO", "Kansas City, KS", "Overland Park", "Olathe", "Independence", "North Kansas City"],
+    "form": "grease",
+    "source": "Name, address, phone from Yelp and the company's own site. Directories also list (816) 741-3300 and (913) 730-8191: confirm which is current. Emergency service is unconfirmed."
+  }
+]
