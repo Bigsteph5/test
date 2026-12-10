@@ -49,6 +49,8 @@ If they say yes, text the link right away and stay on the line:
 - "<Business>: 612 great reviews, but customers can't find them"
 
 ## Objections
+For research-backed targeting, demo and onboarding (who's likeliest to buy, and why a hands-on demo beats explaining), see `AI-SALES-PLAYBOOK.md`.
+
 | They say | You say |
 |---|---|
 | "I get enough work from referrals." | "Great. Referrals still Google you before they call. This makes sure they don't call the next guy instead." |
