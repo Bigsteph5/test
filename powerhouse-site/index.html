@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Powerhouse Systems</title>
+<meta name="claude:search" content="A one-page business website for Powerhouse Systems, an AI and automation service for Kansas City small businesses. Visitors read about website and Google profile setup, AI receptionists, CRM and invoicing automation, and inventory and hiring automations, then request a free audit through a form. Black, white and safety-yellow design with an illustrated hero of local businesses wired to a central power hub. Also: agency landing page, small business AI consulting site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#f2f2ee);--soft:light-dark(#4a4a46,#b9b9b2);--con:light-dark(#d8d8d4,#2a2a28);--con2:light-dark(#ececE9,#222220);--y:#ffe600;--blk:#111111;--line:light-dark(#111111,#f2f2ee)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(36px,5.2vw,58px)}
+h2{font-size:clamp(30px,3.8vw,46px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:2px solid var(--line);font-weight:700;text-decoration:none;font-size:16px;cursor:pointer;background:transparent;color:var(--ink);font-family:inherit}
+.btn.y{background:var(--y);border-color:var(--y);color:var(--blk)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--con)}
+nav{display:flex;align-items:center;gap:16px;max-width:1240px;margin:0 auto;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;margin-right:auto}
+.logo svg{width:34px;height:34px}
+nav .links{display:flex;gap:22px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:500;font-size:16px;padding:10px 0}
+nav .links a:hover{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px}
+nav .btn{min-height:44px;padding:8px 16px}
+@media(max-width:820px){nav .links{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);color:var(--soft)}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hero .where{margin-top:22px;font-size:15px;color:var(--soft)}
+.art{background:var(--con);aspect-ratio:6/5;width:100%}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+
+/* strip */
+.strip{background:var(--blk);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.strip b{display:block;font-size:clamp(24px,2.6vw,32px);color:var(--y);line-height:1.1;margin-bottom:6px}
+.strip span{font-size:16px;color:#d8d8d4}
+@media(max-width:760px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);margin-top:28px}
+.svc article{background:var(--bg);padding:26px 22px 28px;display:flex;flex-direction:column}
+.svc .ic{width:52px;height:52px;margin-bottom:18px}
+.svc ul{margin:0 0 18px;padding-left:18px;color:var(--soft);font-size:16px}
+.svc li{margin-bottom:4px}
+.svc .price{margin-top:auto;font-weight:700;font-size:16px;border-top:1px solid var(--con);padding-top:14px}
+.svc .price em{font-style:normal;background:var(--y);color:var(--blk);padding:1px 6px}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+
+/* who */
+.who{background:var(--con2)}
+.who .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:28px}
+.who h3{display:flex;gap:12px;align-items:center}
+.who h3 svg{width:40px;height:40px;flex:none}
+.who .pain{font-size:16px;color:var(--soft)}
+.who .fix{font-size:16px;border-left:4px solid var(--y);padding-left:12px;margin-top:8px}
+@media(max-width:860px){.who .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:32px;counter-reset:s}
+.steps div{padding:0 24px 0 0;position:relative}
+.steps .bar{height:10px;background:var(--con);margin-bottom:20px;position:relative}
+.steps .bar i{position:absolute;inset:0 auto 0 0;background:var(--y)}
+.steps .wk{font-weight:700;font-size:15px;color:var(--soft);margin-bottom:6px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:28px}}
+
+/* about */
+.about{background:var(--blk);color:#f2f2ee}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.about p{color:#cfcfc8}
+.about ul{list-style:none;padding:0;margin:0;display:grid;gap:2px;background:#3a3a37}
+.about li{background:var(--blk);padding:16px 18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.about li b{color:var(--y)}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* demo */
+.demo{background:var(--y);color:var(--blk)}
+.demo .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.demo h2{margin:0}
+.demo .num{font-size:clamp(28px,3.4vw,40px);font-weight:800;text-decoration:none;color:var(--blk)}
+.demo small{display:block;font-size:14px}
+
+/* audit form */
+.audit .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px)}
+.audit ol{padding-left:20px;color:var(--soft)}
+.audit li{margin-bottom:8px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:var(--con2);padding:clamp(18px,3vw,32px);border:2px solid var(--line)}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+input,select,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:12px;min-height:48px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:0}
+textarea{min-height:96px;resize:vertical}
+.chk{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:flex;align-items:center;gap:8px;font-weight:500;border:2px solid var(--con);padding:8px 12px;min-height:44px;margin:0;cursor:pointer;background:var(--bg)}
+.chk input{width:18px;height:18px;min-height:0;padding:0;accent-color:#111}
+.chk label:has(input:checked){border-color:var(--line);background:var(--y);color:var(--blk)}
+#msg{grid-column:1/-1;font-weight:700;padding:14px;background:var(--y);color:var(--blk);display:none}
+@media(max-width:860px){.audit .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+details{border-top:2px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:2px solid var(--line)}
+summary{font-weight:700;font-size:19px;cursor:pointer;min-height:32px}
+details p{margin:12px 0 0;color:var(--soft)}
+
+footer{background:var(--blk);color:#cfcfc8;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer .logo{color:#fff}
+.note{font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a class="logo" href="#top" aria-label="Powerhouse Systems home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#111"/><path d="M23 5 10 23h9l-3 12 14-19h-9z" fill="#ffe600"/></svg>
+      Powerhouse Systems
+    </a>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#who">Who we help</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn y" href="#audit">Free audit</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>AI systems that answer your calls, fill your calendar and get you paid.</h1>
+      <p class="lede">Powerhouse Systems sets up practical AI and automation for Kansas City small businesses: get found on Google, never miss a customer, and take the busywork off your plate. Most setups are live in about two weeks.</p>
+      <div class="ctas">
+        <a class="btn y" href="#audit">Get your free audit</a>
+        <a class="btn" href="#services">See services</a>
+      </div>
+      <p class="where">Serving the Kansas City metro on both sides of State Line.</p>
+    </div>
+    <svg class="art" viewBox="0 0 600 500" role="img" aria-label="Illustration: a restaurant, a warehouse and a local shop wired to a central Powerhouse hub, with cards showing a call answered by AI, a new 5-star review and an invoice paid">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ececE9"/><stop offset="1" stop-color="#d8d8d4"/></linearGradient>
+      </defs>
+      <rect width="600" height="500" fill="url(#sky)"/>
+      <!-- far skyline -->
+      <g fill="#c4c4bf">
+        <rect x="20" y="150" width="40" height="150"/><rect x="66" y="120" width="30" height="180"/><rect x="100" y="170" width="46" height="130"/>
+        <rect x="440" y="140" width="36" height="160"/><rect x="480" y="105" width="28" height="195"/><path d="M494 105 l0-30 l6 30z"/><rect x="512" y="160" width="52" height="140"/>
+        <rect x="300" y="130" width="30" height="170"/><rect x="334" y="155" width="40" height="145"/>
+      </g>
+      <!-- ground -->
+      <rect y="380" width="600" height="120" fill="#b5b5b0"/>
+      <rect y="380" width="600" height="6" fill="#9d9d98"/>
+
+      <!-- power lines -->
+      <g fill="none" stroke="#111" stroke-width="3">
+        <path d="M120 300 C170 250 230 250 300 236"/>
+        <path d="M300 236 C370 250 420 255 480 290"/>
+        <path d="M300 236 L300 330"/>
+      </g>
+      <g fill="none" stroke="#ffe600" stroke-width="6" stroke-dasharray="10 14" stroke-linecap="round">
+        <path d="M120 300 C170 250 230 250 300 236"/>
+        <path d="M300 236 C370 250 420 255 480 290"/>
+      </g>
+
+      <!-- restaurant -->
+      <g>
+        <ellipse cx="118" cy="392" rx="96" ry="8" fill="#9d9d98"/>
+        <rect x="30" y="296" width="176" height="94" fill="#ffffff"/>
+        <rect x="30" y="296" width="176" height="94" fill="none" stroke="#111" stroke-width="3"/>
+        <rect x="186" y="296" width="20" height="94" fill="#e2e2de"/>
+        <path d="M24 296 h188 l-10 -26 h-168z" fill="#111"/>
+        <g fill="#ffe600"><path d="M42 296 l8 14 l8 -14z"/><path d="M74 296 l8 14 l8 -14z"/><path d="M106 296 l8 14 l8 -14z"/><path d="M138 296 l8 14 l8 -14z"/><path d="M170 296 l8 14 l8 -14z"/></g>
+        <rect x="48" y="326" width="70" height="40" fill="#d8eef6" stroke="#111" stroke-width="3"/>
+        <path d="M52 330 l20 0 l-20 20z" fill="#fff" opacity=".7"/>
+        <rect x="134" y="322" width="40" height="68" fill="#111"/>
+        <rect x="138" y="326" width="32" height="30" fill="#d8eef6"/>
+        <text x="118" y="289" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-weight="800" font-size="13" fill="#fff">BURGERS</text>
+      </g>
+
+      <!-- warehouse -->
+      <g>
+        <ellipse cx="482" cy="392" rx="104" ry="8" fill="#9d9d98"/>
+        <path d="M384 300 L482 270 L580 300 V390 H384 Z" fill="#ffffff" stroke="#111" stroke-width="3"/>
+        <path d="M482 270 L580 300 V390 H540 V306 Z" fill="#e2e2de"/>
+        <rect x="400" y="330" width="44" height="60" fill="#111"/>
+        <g stroke="#555" stroke-width="2"><path d="M400 340h44M400 350h44M400 360h44M400 370h44M400 380h44"/></g>
+        <rect x="456" y="330" width="44" height="60" fill="#111"/>
+        <g stroke="#555" stroke-width="2"><path d="M456 340h44M456 350h44M456 360h44M456 370h44M456 380h44"/></g>
+        <rect x="514" y="316" width="52" height="16" fill="#ffe600" stroke="#111" stroke-width="2"/>
+        <text x="540" y="328" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-weight="800" font-size="10" fill="#111">DOCK 2</text>
+        <g><rect x="512" y="358" width="26" height="20" fill="#c9a26b" stroke="#111" stroke-width="2"/><rect x="540" y="358" width="26" height="20" fill="#b88f58" stroke="#111" stroke-width="2"/><rect x="526" y="338" width="26" height="20" fill="#c9a26b" stroke="#111" stroke-width="2"/><rect x="510" y="378" width="58" height="8" fill="#8a6a3e"/></g>
+      </g>
+
+      <!-- hub -->
+      <g>
+        <ellipse cx="300" cy="392" rx="58" ry="7" fill="#9d9d98"/>
+        <rect x="252" y="330" width="96" height="60" fill="#111"/>
+        <rect x="318" y="330" width="30" height="60" fill="#2a2a28"/>
+        <circle cx="300" cy="236" r="40" fill="#111"/>
+        <circle cx="300" cy="236" r="40" fill="none" stroke="#ffe600" stroke-width="4"/>
+        <path d="M306 212 l-20 28 h13 l-5 20 l22 -30 h-13z" fill="#ffe600"/>
+        <text x="300" y="366" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-weight="800" font-size="13" fill="#ffe600">POWERHOUSE</text>
+      </g>
+
+      <!-- cards -->
+      <g font-family="Hanken Grotesk,sans-serif">
+        <g transform="translate(30 36)">
+          <rect x="6" y="6" width="196" height="76" fill="#111" opacity=".18"/>
+          <rect width="196" height="76" fill="#fff" stroke="#111" stroke-width="2.5"/>
+          <rect width="8" height="76" fill="#ffe600"/>
+          <text x="22" y="28" font-size="14" font-weight="800" fill="#111">Call answered by AI</text>
+          <text x="22" y="48" font-size="12" fill="#4a4a46">Catering order, 40 people</text>
+          <text x="22" y="64" font-size="12" fill="#4a4a46">Booked Fri 11:30 AM</text>
+        </g>
+        <g transform="translate(212 40)">
+          <rect x="6" y="6" width="176" height="64" fill="#111" opacity=".18"/>
+          <rect width="176" height="64" fill="#fff" stroke="#111" stroke-width="2.5"/>
+          <text x="16" y="26" font-size="14" font-weight="800" fill="#111">New Google review</text>
+          <g fill="#ffe600" stroke="#111" stroke-width="1.2"><path d="M24 34l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/><path d="M46 34l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/><path d="M68 34l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/><path d="M90 34l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/><path d="M112 34l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></g>
+        </g>
+        <g transform="translate(398 36)">
+          <rect x="6" y="6" width="176" height="76" fill="#111" opacity=".18"/>
+          <rect width="176" height="76" fill="#fff" stroke="#111" stroke-width="2.5"/>
+          <text x="16" y="28" font-size="14" font-weight="800" fill="#111">Low stock alert</text>
+          <text x="16" y="48" font-size="12" fill="#4a4a46">Pallet wrap: 3 left</text>
+          <text x="16" y="64" font-size="12" fill="#4a4a46">Reorder sent to Slack</text>
+        </g>
+        <g transform="translate(220 430)">
+          <rect x="6" y="6" width="160" height="50" fill="#111" opacity=".25"/>
+          <rect width="160" height="50" fill="#ffe600" stroke="#111" stroke-width="2.5"/>
+          <text x="14" y="22" font-size="13" font-weight="800" fill="#111">Invoice #1042 paid</text>
+          <text x="14" y="39" font-size="12" fill="#111">Auto-reminder worked</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="band strip" aria-label="What we handle">
+  <div class="wrap">
+    <div><b>Get found</b><span>Websites and Google Business Profiles</span></div>
+    <div><b>Answer every call</b><span>AI receptionist, 24/7</span></div>
+    <div><b>Get paid</b><span>CRM, invoices and payment reminders</span></div>
+    <div><b>Run smoother</b><span>Hiring, inventory and reporting automations</span></div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Four systems. Pick one or run them all.</h2>
+    <p>Every setup uses tools you can keep: no lock-in, plain-English training for your team, and a monthly plan if you want us to keep it running.</p>
+    <div class="svc" id="svc"></div>
+    <p class="note" style="margin-top:14px">Prices are starting points. Your free audit comes with a fixed quote.</p>
+  </div>
+</section>
+
+<section class="band who" id="who">
+  <div class="wrap">
+    <h2>Built for businesses that run on their feet.</h2>
+    <p>We know restaurants and warehouses from the inside, and we build for owners who don't have time to learn software.</p>
+    <div class="grid" id="whoGrid"></div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>From first call to running system in about two weeks.</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Real operations experience, not just software.</h2>
+      <p>Powerhouse Systems was started in Kansas City by a business administration student with hands-on experience in logistics, warehouse operations, inventory and fast food.</p>
+      <p>That means we start with how your day actually runs (the rush, the counts, the no-shows, the unpaid invoices) and only then pick the tools. You get systems your crew will actually use.</p>
+      <a class="btn y" href="#audit">Book a free audit</a>
+    </div>
+    <ul>
+      <li><span>Websites and Google Business Profile</span><b>Get found</b></li>
+      <li><span>AI receptionist (Vapi, GoHighLevel)</span><b>Answer</b></li>
+      <li><span>CRM, invoicing and payment reminders</span><b>Get paid</b></li>
+      <li><span>Make, Zapier, Slack and custom scripts</span><b>Automate</b></li>
+      <li><span>Logistics, warehouse and inventory</span><b>Operations</b></li>
+      <li><span>Fast food and restaurant operations</span><b>Operations</b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band demo" aria-label="Try the AI receptionist">
+  <div class="wrap">
+    <div>
+      <h2>Hear it for yourself.</h2>
+      <p style="margin:6px 0 0">Call our AI receptionist. Ask it a question or book a time.</p>
+    </div>
+    <div>
+      <a class="num" href="tel:+18165550142">(816) 555-0142</a>
+      <small>Sample number shown until the demo line is live. Call or text.</small>
+    </div>
+  </div>
+</section>
+
+<section class="band audit" id="audit">
+  <div class="wrap">
+    <div>
+      <h2>Get a free AI and visibility audit.</h2>
+      <p>In 20 minutes we'll look at your business the way customers see it, and where time is slipping away. You'll get:</p>
+      <ol>
+        <li>A scorecard for your Google profile, reviews and website</li>
+        <li>A check on how calls and leads are handled after hours</li>
+        <li>The three automations that would save you the most time</li>
+        <li>A fixed quote, with no obligation to buy</li>
+      </ol>
+      <p class="note">Contact: hello@powerhousesystems.com (sample address until the domain is set up)</p>
+    </div>
+    <form id="f" novalidate>
+      <div><label for="fname">Your name</label><input id="fname" name="fname" autocomplete="name" required></div>
+      <div><label for="biz">Business name</label><input id="biz" name="biz" autocomplete="organization" required></div>
+      <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="full"><label for="type">Type of business</label>
+        <select id="type" name="type">
+          <option>Restaurant or fast food</option>
+          <option>Warehouse, 3PL or distribution</option>
+          <option>Home services or trades</option>
+          <option>Retail or local shop</option>
+          <option>Office or professional services</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="full"><label id="needL">What do you want help with?</label>
+        <div class="chk" role="group" aria-labelledby="needL">
+          <label><input type="checkbox" id="n1" value="Get found"> Getting found online</label>
+          <label><input type="checkbox" id="n2" value="Calls"> Missed calls</label>
+          <label><input type="checkbox" id="n3" value="Invoices"> Invoices and payments</label>
+          <label><input type="checkbox" id="n4" value="Hiring"> Hiring</label>
+          <label><input type="checkbox" id="n5" value="Inventory"> Inventory</label>
+        </div>
+      </div>
+      <div class="full"><label for="note">Anything else?</label><textarea id="note" name="note" placeholder="Biggest headache right now"></textarea></div>
+      <div class="full"><button class="btn y" type="submit">Request my free audit</button></div>
+      <div id="msg" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <div id="faqList"></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#ffe600"/><path d="M23 5 10 23h9l-3 12 14-19h-9z" fill="#111"/></svg>Powerhouse Systems</a>
+      <p style="margin-top:10px">AI and automation for Kansas City small businesses.</p>
+    </div>
+    <div>
+      <p style="margin:0">Kansas City metro, Missouri and Kansas<br>(816) 555-0142 · hello@powerhousesystems.com<br><span style="font-size:14px">Sample contact details</span></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const ico = {
+  find:'<svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#ffe600"/><circle cx="23" cy="23" r="11" fill="none" stroke="#111" stroke-width="4"/><path d="M31 31l10 10" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg>',
+  call:'<svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#ffe600"/><path d="M17 12h7l3 8-4 3c2 4 5 7 9 9l3-4 8 3v7c0 2-2 3-4 3C25 41 11 27 11 16c0-2 2-4 6-4z" fill="#111"/></svg>',
+  pay:'<svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#ffe600"/><path d="M14 10h24v32l-4-3-4 3-4-3-4 3-4-3-4 3z" fill="#111"/><path d="M19 19h14M19 25h14M19 31h8" stroke="#ffe600" stroke-width="3"/></svg>',
+  ops:'<svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#ffe600"/><rect x="10" y="28" width="14" height="13" fill="#111"/><rect x="27" y="28" width="14" height="13" fill="#111"/><rect x="18" y="13" width="14" height="13" fill="#111"/></svg>'
+};
+const svc = [
+  {i:'find',t:'Get Found',d:['Website built and hosted','Google Business Profile set up and optimized','Automatic review requests','Photos, hours and services kept current'],p:'From $750 setup + $99/mo'},
+  {i:'call',t:'Never Miss a Customer',d:['AI receptionist answers 24/7','Books appointments and takes orders','Missed-call text-back in seconds','Call summaries sent to your phone'],p:'From $500 setup + $297/mo'},
+  {i:'pay',t:'Back-Office Autopilot',d:['CRM with your leads and customers in one place','Invoices and recurring billing','Automatic payment reminders','Monthly plain-English cash summary'],p:'From $500 setup + $150/mo'},
+  {i:'ops',t:'Powerhouse Ops',d:['Applicant text-back and interview booking','Low-stock alerts and reorder reminders','Daily KPI report to Slack or email','Custom automations for your workflow'],p:'From $1,500 per project'}
+];
+document.getElementById('svc').innerHTML = svc.map(s=>`<article>${ico[s.i]}<h3>${s.t}</h3><ul>${s.d.map(x=>`<li>${x}</li>`).join('')}</ul><div class="price"><em>${s.p}</em></div></article>`).join('');
+
+const whoI = {
+  food:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#111"/><path d="M8 18c0-6 6-9 12-9s12 3 12 9z" fill="#ffe600"/><rect x="8" y="21" width="24" height="3" fill="#ffe600"/><path d="M8 27h24c0 3-2 4-4 4H12c-2 0-4-1-4-4z" fill="#ffe600"/></svg>',
+  wh:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#111"/><path d="M6 16 20 8l14 8v16H6z" fill="#ffe600"/><rect x="12" y="20" width="16" height="12" fill="#111"/><path d="M12 24h16M12 28h16" stroke="#ffe600" stroke-width="1.5"/></svg>',
+  shop:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#111"/><path d="M7 10h26l2 8H5z" fill="#ffe600"/><rect x="8" y="18" width="24" height="14" fill="#ffe600"/><rect x="17" y="23" width="7" height="9" fill="#111"/></svg>'
+};
+const who = [
+  {i:'food',t:'Restaurants and fast food',p:'Constant hiring, no-show shifts, reviews nobody answers, and catering calls that go to voicemail during the rush.',f:'Applicant text-back, review replies, AI phone ordering for catering, and daily sales and labor reports.'},
+  {i:'wh',t:'Warehouses and distributors',p:'Inventory in spreadsheets, surprise stock-outs, order entry typed twice, and customers emailing to ask where their order is.',f:'Low-stock alerts, reorder reminders, automatic order updates and a daily KPI report your team reads in Slack.'},
+  {i:'shop',t:'Local service businesses',p:'Hard to find on Google, missed calls while on the job, and invoices that go out late or never get paid.',f:'Google profile and website, AI receptionist, CRM follow-up and automatic invoice reminders.'}
+];
+document.getElementById('whoGrid').innerHTML = who.map(w=>`<div><h3>${whoI[w.i]}${w.t}</h3><p class="pain">${w.p}</p><p class="fix">${w.f}</p></div>`).join('');
+
+const steps = [
+  {w:'Day 1',t:'Free audit',d:'A 20-minute call or visit. We score your online presence and find where time and customers are slipping away.',v:15},
+  {w:'Days 2 to 12',t:'Build',d:'We set up your systems, connect your existing tools and test every call flow, form and reminder.',v:70},
+  {w:'Day 14 onward',t:'Launch and support',d:'Your team gets a short training. We monitor, fix and improve each month, and you get a simple report.',v:100}
+];
+document.getElementById('steps').innerHTML = steps.map(s=>`<div><div class="bar"><i style="width:${s.v}%"></i></div><div class="wk">${s.w}</div><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
+
+const faq = [
+  ['Do I need to be good with technology?','No. We set everything up, train your team in plain English and handle the upkeep if you choose a monthly plan.'],
+  ['Will the AI receptionist sound like a robot?','Modern AI voices sound natural. It answers your common questions, books times and takes messages, and it hands off to a person whenever you want.'],
+  ['Am I locked into a contract?','Monthly plans are month to month. Setups use tools you own, so your website, profile and data stay yours.'],
+  ['Do you do bookkeeping or taxes?','We automate invoicing, reminders and reporting. For tax and accounting advice we work alongside your CPA.'],
+  ['What areas do you serve?','The Kansas City metro on both the Missouri and Kansas sides, in person or remotely.']
+];
+document.getElementById('faqList').innerHTML = faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+const f = document.getElementById('f'), msg = document.getElementById('msg');
+f.addEventListener('submit', e=>{
+  e.preventDefault();
+  const need = ['fname','biz','email'].filter(id=>!document.getElementById(id).value.trim());
+  msg.style.display='block';
+  if(need.length){ msg.textContent='Please fill in your name, business name and email.'; document.getElementById(need[0]).focus(); return; }
+  msg.textContent='Thanks! This preview form is not connected yet. Once live, requests will go straight to the Powerhouse Systems CRM.';
+});
+}
+</script>
+</body>
+</html>
