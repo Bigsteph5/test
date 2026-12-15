@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Powerhouse Systems</title>
-<meta name="claude:search" content="An animated one-page website for Powerhouse Systems, an AI and automation agency for Kansas City small businesses. Visitors watch an AI receptionist call play in a phone mock-up over a glowing city skyline, follow an animated workflow from call to paid invoice, play a demo video, estimate lost revenue with a missed-call calculator, and request a free audit. Deep blue, electric blue and coral design with illustrated service cards, industry scenes and a sample dashboard. Also: AI agency landing page, SaaS-style marketing site.">
+<meta name="claude:search" content="An animated one-page website for Powerhouse Systems, an AI and automation agency for Kansas City small businesses. Visitors watch an AI receptionist call play in a phone mock-up over a looping night video of the Kansas City skyline, follow an animated workflow from call to paid invoice, play a demo video, estimate lost revenue with a missed-call calculator, and request a free audit. Deep blue, electric blue and coral design with illustrated service cards, industry scenes and a sample dashboard. Also: AI agency landing page, SaaS-style marketing site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -53,13 +53,13 @@ nav .btn{min-height:44px;padding:8px 18px;animation:none;white-space:nowrap}
 @media(max-width:420px){.logo{font-size:16px}.logo svg{width:30px;height:30px}nav{gap:10px}}
 
 /* hero */
-.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;padding-bottom:clamp(140px,16vw,220px);background:radial-gradient(120% 90% at 70% 10%,#14317a 0%,var(--navy) 60%)}
-.hero::before{content:"";position:absolute;inset:-20%;background:radial-gradient(35% 30% at 75% 35%,rgba(56,189,248,.22),transparent 70%),radial-gradient(30% 28% at 12% 70%,rgba(37,99,255,.25),transparent 70%);animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;padding-bottom:clamp(60px,8vw,110px);background:radial-gradient(120% 90% at 70% 10%,#14317a 0%,var(--navy) 60%)}
+.hero::before{content:"";position:absolute;inset:-20%;z-index:1;background:radial-gradient(35% 30% at 75% 35%,rgba(56,189,248,.22),transparent 70%),radial-gradient(30% 28% at 12% 70%,rgba(37,99,255,.25),transparent 70%);animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
 @keyframes drift{to{transform:translate(-4%,3%) rotate(4deg)}}
-.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(120,160,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,255,.07) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 60% at 50% 35%,#000,transparent);pointer-events:none}
-.sky{position:absolute;left:0;right:0;bottom:0;height:clamp(140px,18vw,240px);width:100%;pointer-events:none}
-.sky .w{animation:tw 3s ease-in-out infinite}
-@keyframes tw{50%{opacity:.25}}
+.grid-bg{position:absolute;inset:0;z-index:1;opacity:.6;background-image:linear-gradient(rgba(120,160,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,255,.07) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 60% at 50% 35%,#000,transparent);pointer-events:none}
+.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;pointer-events:none}
+.hshade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,21,52,.93) 0%,rgba(8,21,52,.78) 45%,rgba(8,21,52,.4) 100%),linear-gradient(180deg,rgba(8,21,52,.5) 0%,transparent 30%,transparent 70%,var(--navy) 100%)}
+@media(max-width:900px){.hshade{background:linear-gradient(180deg,rgba(8,21,52,.75),rgba(8,21,52,.85) 60%,var(--navy))}}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;width:100%;z-index:2}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid var(--line);border-radius:999px;font-size:15px;color:var(--soft);margin-bottom:22px;background:rgba(255,255,255,.04)}
 .pill i{width:10px;height:10px;border-radius:50%;background:var(--mint);animation:live 1.6s infinite;margin-left:4px}
@@ -303,7 +303,8 @@ footer .logo{color:#fff}
 <main id="top">
 <section class="band hero dark">
   <div class="grid-bg"></div>
-  <svg class="sky" id="sky" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <video class="hv" id="hv" autoplay muted loop playsinline poster="media/kc-hero.jpg" aria-hidden="true"><source src="media/kc-hero.mp4" type="video/mp4"></video>
+  <div class="hshade"></div>
   <div class="wrap">
     <div>
       <div class="pill"><i></i>Kansas City AI and automation</div>
@@ -547,21 +548,8 @@ footer .logo{color:#fff}
 const $ = id => document.getElementById(id);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* skyline */
-{
-  let seed = 7; const rnd = () => (seed = (seed*9301+49297)%233280)/233280;
-  let x = 0, far = '', near = '', win = '';
-  while(x < 1440){ const w = 40+rnd()*70, h = 60+rnd()*110; far += `<rect x="${x}" y="${240-h-30}" width="${w}" height="${h+30}" fill="#12286a" opacity=".7"/>`; x += w+4; }
-  x = 0;
-  while(x < 1440){
-    const w = 50+rnd()*90, h = 40+rnd()*120;
-    near += `<rect x="${x}" y="${240-h}" width="${w}" height="${h}" fill="#0a1a46"/>`;
-    if(rnd()>.75) near += `<rect x="${x+w/2-2}" y="${240-h-26}" width="4" height="26" fill="#0a1a46"/><circle cx="${x+w/2}" cy="${240-h-28}" r="3" fill="#ff5a36" class="w"/>`;
-    for(let wy=240-h+12; wy<232; wy+=16) for(let wx=x+8; wx<x+w-10; wx+=14) if(rnd()>.72) win += `<rect class="w" x="${wx.toFixed(0)}" y="${wy}" width="6" height="8" rx="1" fill="${rnd()>.3?'#38bdf8':'#ffd27a'}" style="animation-delay:${(-rnd()*3).toFixed(2)}s;opacity:.85"/>`;
-    x += w+6;
-  }
-  $('sky').innerHTML = far + near + win + '<rect y="232" width="1440" height="8" fill="#081534"/>';
-}
+/* hero video */
+if(reduce){ const v=$('hv'); v.removeAttribute('autoplay'); v.pause(); }
 
 /* rotating word */
 const words = ['phone calls','Google reviews','invoices','hiring','inventory','follow-ups'];
