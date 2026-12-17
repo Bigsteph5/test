@@ -1,0 +1,31 @@
+:root{color-scheme:light;--navy:#081534;--blue:#2563ff;--sky:#38bdf8;--ink:#0b1533;--soft:#4a5878;--line:#d7e1f5;--ice:#f3f7ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.top{background:var(--navy);color:#eef3ff;padding:18px max(5vw,16px)}
+.top div{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:32px;height:32px}
+.top nav a{color:#9fb0d4;text-decoration:none;font-size:15px;margin-left:18px;padding:10px 0;display:inline-block}
+.top nav a:hover,.top nav a[aria-current]{color:#fff}
+.hd{background:linear-gradient(110deg,var(--navy),#16306e);color:#fff;padding:clamp(40px,6vw,72px) max(5vw,16px)}
+.hd div{max-width:860px;margin:0 auto}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em}
+.hd p{margin:0;color:#c3d1f0}
+main{max-width:860px;margin:0 auto;padding:clamp(28px,4vw,48px) max(5vw,16px) 64px}
+.toc{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:28px}
+.toc a{flex:none;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--ink);background:var(--ice)}
+.sum{background:var(--ice);border-left:4px solid var(--blue);padding:18px 20px;border-radius:0 12px 12px 0;margin-bottom:32px}
+.sum p{margin:0}
+h2{font-size:24px;line-height:1.2;margin:40px 0 10px;letter-spacing:-.01em}
+h3{font-size:18px;margin:22px 0 6px}
+p,li{max-width:68ch}
+ul{padding-left:22px}
+li{margin-bottom:6px}
+.key{background:#fff7f4;border:1px solid #ffd5c9;border-radius:12px;padding:16px 18px;margin:16px 0}
+.note{font-size:14px;color:var(--soft);border-top:1px solid var(--line);margin-top:48px;padding-top:18px}
+footer{background:var(--navy);color:#9fb0d4;font-size:15px;padding:28px max(5vw,16px)}
+footer div{max-width:860px;margin:0 auto;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:#fff}

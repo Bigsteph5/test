@@ -5,6 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Powerhouse Systems</title>
 <meta name="claude:search" content="An animated one-page website for Powerhouse Systems, an AI and automation agency for Kansas City small businesses. Visitors watch an AI receptionist call play in a phone mock-up over a looping night video of the Kansas City skyline, follow an animated workflow from call to paid invoice, play a demo video, estimate lost revenue with a missed-call calculator, and request a free audit. Deep blue, electric blue and coral design with illustrated service cards, industry scenes and a sample dashboard. Also: AI agency landing page, SaaS-style marketing site.">
+<meta name="description" content="Powerhouse Systems sets up AI receptionists, websites, Google Business Profiles, CRM and invoice automation for Kansas City small businesses. Get a free AI and visibility audit.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#081534">
+<!-- Update this domain everywhere once it is purchased -->
+<link rel="canonical" href="https://www.powerhousesystems.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Powerhouse Systems">
+<meta property="og:title" content="Powerhouse Systems | AI and automation for Kansas City small businesses">
+<meta property="og:description" content="AI receptionists, websites and automations that answer every customer and get you paid. Free audit for KC businesses.">
+<meta property="og:url" content="https://www.powerhousesystems.com/">
+<meta property="og:image" content="https://www.powerhousesystems.com/media/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Powerhouse Systems: AI that answers your calls and gets you paid, over the Kansas City skyline at night">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Powerhouse Systems | AI and automation for Kansas City small businesses">
+<meta name="twitter:description" content="AI receptionists, websites and automations that answer every customer and get you paid.">
+<meta name="twitter:image" content="https://www.powerhousesystems.com/media/share.jpg">
+<meta name="geo.region" content="US-MO">
+<meta name="geo.placename" content="Kansas City">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Powerhouse Systems","description":"AI receptionists, websites, Google Business Profile setup, CRM and invoice automation, and operations automation for Kansas City small businesses.","url":"https://www.powerhousesystems.com/","logo":"https://www.powerhousesystems.com/favicon.svg","image":"https://www.powerhousesystems.com/media/share.jpg","telephone":"+1-816-555-0142","email":"hello@powerhousesystems.com","address":{"@type":"PostalAddress","addressLocality":"Kansas City","addressRegion":"MO","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Kansas City, MO"},{"@type":"City","name":"Kansas City, KS"},{"@type":"City","name":"Overland Park"},{"@type":"City","name":"Olathe"},{"@type":"City","name":"Independence"},{"@type":"City","name":"Lee's Summit"},{"@type":"City","name":"Liberty"},{"@type":"City","name":"Shawnee"}],"priceRange":"$$","knowsAbout":["AI receptionist","Google Business Profile","Website design","CRM automation","Invoice automation","Inventory automation","Restaurant automation","Warehouse automation"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Get Found: website and Google Business Profile"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Never Miss a Customer: AI receptionist and missed-call text-back"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Back-Office Autopilot: CRM, invoicing and payment reminders"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Powerhouse Ops: hiring, inventory and reporting automation"}}]}}
+</script>
+<!-- Analytics: paste your Google Analytics 4 tag here once the site is on its own domain -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -265,6 +291,10 @@ textarea{min-height:100px;resize:vertical}
 .chk input{width:18px;height:18px;accent-color:#fff}
 .chk label:has(input:checked){border-color:var(--blue);background:var(--blue);color:#fff}
 form .btn{width:100%}
+.consent label{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft);line-height:1.45;cursor:pointer}
+.consent input{width:20px;height:20px;flex:none;margin-top:1px;accent-color:#2563ff}
+.fine{font-size:14px;color:var(--soft);margin:0}
+.fine a{color:var(--blue)}
 #msg{grid-column:1/-1;font-weight:600;padding:14px 16px;border-radius:12px;background:#e3ecff;color:var(--blue);display:none}
 @media(max-width:860px){.audit .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
@@ -304,7 +334,7 @@ footer .logo{color:#fff}
 <main id="top">
 <section class="band hero dark">
   <div class="grid-bg"></div>
-  <video class="hv" id="hv" autoplay muted loop playsinline poster="media/kc-hero.jpg" aria-hidden="true"><source src="media/kc-hero.mp4" type="video/mp4"></video>
+  <video class="hv" id="hv" autoplay muted loop playsinline preload="auto" poster="media/kc-hero.jpg" aria-hidden="true"><source src="media/kc-hero.mp4" type="video/mp4"></video>
   <div class="hshade"></div>
   <div class="wrap">
     <div>
@@ -520,7 +550,9 @@ footer .logo{color:#fff}
         </div>
       </div>
       <div class="full"><label for="note">Biggest headache right now?</label><textarea id="note"></textarea></div>
+      <div class="full consent"><label><input type="checkbox" id="sms"> I agree to receive text messages from Powerhouse Systems about my audit request and appointments. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase.</label></div>
       <div class="full"><button class="btn c" type="submit">Request my free audit</button></div>
+      <p class="full fine">By submitting, you agree to our <a href="terms.html">terms</a> and <a href="privacy.html">privacy policy</a>.</p>
       <div id="msg" role="status"></div>
     </form>
   </div>
@@ -540,7 +572,7 @@ footer .logo{color:#fff}
       <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2563ff"/><path d="M23 6 11 23h8l-3 11 13-18h-8z" fill="#fff"/></svg>Powerhouse Systems</a>
       <p style="margin-top:10px">AI and automation for Kansas City small businesses.</p>
     </div>
-    <p style="margin:0">Kansas City metro, Missouri and Kansas<br>(816) 555-0142 · hello@powerhousesystems.com<br><span class="note">Sample contact details</span></p>
+    <p style="margin:0">Kansas City metro, Missouri and Kansas<br><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a><br>(816) 555-0142 · hello@powerhousesystems.com<br><span class="note">Sample contact details</span></p>
   </div>
 </footer>
 
